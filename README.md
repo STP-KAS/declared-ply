@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # Declared ply
 
 A public note based on the author of [biryukovmaxim/vprog-tictactoe](https://github.com/biryukovmaxim/vprog-tictactoe). It is not a pull request, not a comment, and not a node.
@@ -96,3 +100,12 @@ These are disagreements inside the sources. This crate does not patch them.
 | Campaign counters | The 25 Sep status file is behind the finished log. Recounted 29 Sep: 1,842 accepted sends, 885,963 send failures, 33,771 game failures, 0 finished games. 919,418 failures are HTML where the client expected JSON. |
 
 The hosted page and this crate are not "vProgs live". Topic 387 is not a product.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
